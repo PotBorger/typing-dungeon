@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+amp.log
+
+.DS_Store
+leaderboard.json
+save_slot*.json

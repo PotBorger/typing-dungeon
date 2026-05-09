@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "player": {
+    "name": "HERO",
+    "level": 1
+  },
+  "xp": 90,
+  "gold": 67,
+  "total_xp": 90,
+  "total_gold_earned": 95,
+  "floor": 1,
+  "current_world": 1,
+  "worlds_unlocked": 1,
+  "perks": {},
+  "skills": {},
+  "relics": {},
+  "shop_upgrades": {},
+  "reward_reroll_available": false,
+  "move_upgrades": {},
+  "stats": {
+    "floors_cleared": 0,
+    "enemies_defeated": 0,
+    "total_damage_dealt": 0,
+    "words_typed": 0,
+    "total_characters_typed": 0,
+    "total_typing_time": 0.0,
+    "highest_combo": 0,
+    "crit_count": 0
+  },
+  "run_history": {
+    "perks_collected": [],
+    "move_upgrades_taken": [],
+    "curses_taken": [],
+    "enemies_defeated_by_key": {},
+    "timeline": []
+  }
+}
