@@ -56,6 +56,18 @@ The game still runs without audio if `afplay` is unavailable.
 
 Use a real terminal like Terminal.app or iTerm2 rather than an IDE output pane.
 
+### Download and Run in the Terminal
+
+No pip dependencies are required for the core game loop.
+
+```bash
+git clone https://github.com/PotBorger/typing-dungeon.git
+cd typing-dungeon
+python3 main.py
+```
+
+If your machine maps `python` to Python 3.10+, this also works:
+
 ```bash
 python main.py
 ```

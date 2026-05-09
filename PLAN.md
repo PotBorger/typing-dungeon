@@ -627,3 +627,4 @@ Longer fights get a mid-battle shift at 50% HP.
 
 85. **Portfolio README rewrite**: Replaced the class-style weekly update in `README.md` with a public-facing project README. The new version explains the current game loop, combat systems, progression features, controls, architecture boundaries, run instructions, testing command, and video link.
 86. **Verification**: Re-ran `pytest tests/test_mechanics.py -q` while updating docs; the suite passed with 172 tests.
+87. **Terminal setup docs**: Expanded `README.md` so new players can download and launch the project directly from a terminal using `git clone`, `cd typing-dungeon`, and `python3 main.py`, with a fallback note for environments where `python` already points to Python 3.
